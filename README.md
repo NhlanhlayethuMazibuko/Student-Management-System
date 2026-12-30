@@ -56,6 +56,12 @@ A web app for managing student records. Built with ASP.NET Core MVC, includes us
 
 ---
 
+## Screenshots
+
+**Home page**
+
+![Home page](screenshots/home.png)
+
 ## Author
 
 Nhlanhlayethu Mazibuko  
